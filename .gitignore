@@ -1,0 +1,11 @@
+/mark/build/
+/release/
+/local-mark.sh
+__pycache__/
+*.pyc
+*.log
+*.elf
+*.o
+.env
+.DS_Store
+Thumbs.db
