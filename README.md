@@ -5,6 +5,18 @@ Nintendo Switch 的 microSD 和机身 eMMC 文件测速工具。支持顺序、�
 > [!WARNING]
 > 测速会实际写入文件，仅读取模式也会先写入测试数据。请先备份重要数据，运行期间不要待机、关机或拔卡。机身存储测试仅适用于可访问 USER 的 Atmosphère sysMMC 环境。
 
+## 界面预览
+
+![SwitchSD Mark v1.4.1 测速界面（模拟数据）](docs/images/mark-1.4.1.png)
+
+### microSD 实机测速对比
+
+以下两张截图来自 v1.2.1，测试文件为 64 MiB，各测 1 轮。点击截图可查看原图。
+
+| SDR104 模式 | DDR166 模式 |
+| :---: | :---: |
+| [![SDR104 实测结果](docs/images/sdr104.jpg)](docs/images/sdr104.jpg) | [![DDR166 实测结果](docs/images/ddr166.jpg)](docs/images/ddr166.jpg) |
+
 ## 下载与使用
 
 [中文安装包](https://github.com/SABER-BLUE/SwitchSD-Mark/raw/refs/heads/main/downloads/SwitchSD-Mark-1.4.1-zh-CN.zip) · [English package](https://github.com/SABER-BLUE/SwitchSD-Mark/raw/refs/heads/main/downloads/SwitchSD-Mark-1.4.1-en.zip) · [中文说明](mark/README.md) · [English guide](mark/README-en.md)
